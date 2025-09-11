@@ -45,12 +45,10 @@
   <ItemGroup>
     <Compile Include="Enemigos.cs" />
     <Compile Include="Juego.cs" />
-    <Compile Include="Ladron.cs" />
     <Compile Include="Personaje.cs" />
     <Compile Include="Policia.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="TDecision.cs" />
     <Compile Include="TDecisiones.cs" />
   </ItemGroup>
   <ItemGroup>

@@ -15,12 +15,12 @@ namespace Juego_de_aventura_de_texto
 
         public Juego()
         {
-            jugador = new Policia("Aventurero", 100);
+            jugador = new Policia("Detective", 100);
             inventario = new List<string>();
             pistas = new Dictionary<string, string>()
         {
             {"cueva", "Oscura y peligrosa"},
-            {"bosque", "Lleno de criaturas"},
+            {"bosque", "Lleno de sospechosos"},
             {"cabaña abandonada", "El jefe final te espera"}
         };
         }
@@ -84,6 +84,12 @@ namespace Juego_de_aventura_de_texto
                     return;
                 }
                 turno++;
+            }
+            // for
+            Console.WriteLine("¡Es tu turno de atacar!");
+            for (int i = 0; i < Enemigos.Length; i++)
+            {
+                Console.WriteLine($"Atacas al {Enemigos[i]} y lo derrotas!");
             }
 
             inventario.Add("Carta Misteriosa");
