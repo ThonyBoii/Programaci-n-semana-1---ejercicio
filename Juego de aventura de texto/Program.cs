@@ -10,6 +10,8 @@ namespace Juego_de_aventura_de_texto
     {
         static void Main(string[] args)
         {
+            Juego juego = new Juego();
+            juego.TomarDecision();
         }
     }
 }
