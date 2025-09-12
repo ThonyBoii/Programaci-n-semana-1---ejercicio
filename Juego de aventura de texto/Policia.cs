@@ -12,7 +12,7 @@ namespace Juego_de_aventura_de_texto
 
         public override void MostrarInfo()
         {
-            Console.WriteLine($"Soy el héroe {Nombre} con {Vida} de vida.");
+            Console.WriteLine($"Soy el detective {Nombre} con {Vida} de vida.");
         }
     }
 }
